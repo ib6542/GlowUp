@@ -1,0 +1,1 @@
+Permanent Home check-in beneath calendar. Existing visit storage and timer reused. No migration.
