@@ -1,0 +1,1 @@
+RC11: first launch profile wizard; permanent profile access; daily targets links; per-target manual overrides; existing storage and check-in retained. Profile inputs support metric and imperial; other app weight displays remain in lb. Adult estimates only. Export backup before installing.
