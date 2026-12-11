@@ -1,0 +1,4 @@
+GlowUp 13.9 RC8 — Functional Home
+Upload contents, including glowup/ and art/, to existing repository. Export backups first; no migration or reset.
+Home includes inline Fuel form with existing catalogue, frequent/favorite foods and saved recipe portion links; water add/custom/undo/history; recovery mood, energy, sleep quality, soreness and stress; Cycle shortcut only when enabled. Training links open existing training views. RC7 visual styles and storage keys unchanged.
+Tested simulated mobile Chromium: Home two columns, direct Costco half-slice entry 355 kcal, custom water log and undo, recovery mood save, optional Cycle toggle, no page errors. Physical iPhone, live Garmin, live service worker, recipe logging and full regression not verified.
