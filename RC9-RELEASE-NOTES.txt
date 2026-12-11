@@ -1,0 +1,1 @@
+RC9: fixes Home disclosure sizing by eliminating percentage-height summaries and using explicit open-state classes and intrinsic panel sizing. Preserves RC8 storage, features and install paths. No video content added.
