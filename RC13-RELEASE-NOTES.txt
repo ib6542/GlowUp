@@ -1,0 +1,1 @@
+RC13: shared portion conversion metadata for diary and recipe editor; generic milk cup defaults; Home cards respect explicit collapsed state; no storage migration. Unsupported conversions and missing nutrition remain unknown.

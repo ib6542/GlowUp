@@ -1,0 +1,1 @@
+RC12 targeted fix: Home Weight opens a separate modal; packaged food import supports direct serving values and per-100g conversion, with missing nutrients left blank. No live barcode or iPhone validation. Back up before deploying.
