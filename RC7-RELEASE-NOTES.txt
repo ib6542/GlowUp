@@ -1,0 +1,5 @@
+GlowUp 13.9 RC7
+Install: upload contents of this folder to main, preserving art/ and glowup/. Export existing records first. Do not delete the existing installed app.
+Colorful compact Home is the default even if older accessibility styles are enabled; choose Use accessibility layout on Home below Customize Home to honor those preferences on Home. Other screens retain their preferences.
+93 catalogue reference entries (some supplement existing entries). Restaurant nutrition is estimated; unknown nutrition left blank. Jeni scoop approximation 1/3 US cup, not measured shop portion. Costco stuffed pepper calories per listed serving, verify package. Whole Foods flavors without label data require manual input. Existing recipe and saved-food features retained; new frequent foods and last-portion shortcuts added.
+Testing: isolated Chromium rendering and simulated localStorage; no physical Safari or live Garmin verification; service-worker installation not tested live.
