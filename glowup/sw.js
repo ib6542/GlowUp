@@ -1,5 +1,5 @@
-const VERSION='13.9-RC15', SCOPE=new URL(self.registration.scope), CACHE='glowup-shell-'+VERSION+'-'+encodeURIComponent(SCOPE.pathname);
-const CORE=['index.html','app-139rc15.js','manifest.json','icon.png','icon512.png', ...['assist','bike','cable','db','hip','leg','machine','stairs','stretch','tread'].map(n=>'art/'+n+'.svg')];
+const VERSION='13.9-RC21', SCOPE=new URL(self.registration.scope), CACHE='glowup-shell-'+VERSION+'-'+encodeURIComponent(SCOPE.pathname);
+const CORE=['index.html','app-139rc21.js','manifest.json','icon.png','icon512.png', ...['assist','bike','cable','db','hip','leg','machine','stairs','stretch','tread'].map(n=>'art/'+n+'.svg')];
 const abs=p=>new URL(p,SCOPE).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE.map(p=>new Request(abs(p),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('glowup-shell-')&&k.endsWith('-'+encodeURIComponent(SCOPE.pathname))&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
